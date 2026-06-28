@@ -1,0 +1,8 @@
+jobs:
+  specs:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, ubuntu-24.04, ubuntu-22.04]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - run: curl -sL https://yabs.sh | bash -s -- -fig
