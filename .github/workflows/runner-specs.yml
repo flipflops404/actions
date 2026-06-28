@@ -1,3 +1,8 @@
+name: Runner Specs (YABS)
+
+on:
+  workflow_dispatch:
+
 jobs:
   specs:
     strategy:
